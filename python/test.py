@@ -4,9 +4,13 @@ ser = serial.Serial("/dev/ttyUSB1", 115200)
 
 x = input("Start")
 
-ser.write(b"12345")
+for i in range(4):
+    print(f"Continue {i} :")
+    input()
+    ser.write(b"123")
 
-data = ser.read(5)
-print(int(data))
+print("FINAL")
+input()
+ser.write(b"123")
 
 ser.close()
