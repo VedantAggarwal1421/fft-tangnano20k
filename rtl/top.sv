@@ -155,6 +155,8 @@ module top (
             transferring_results <= 1'b0;
             of_rd_ready          <= 1'b0;
             we                   <= 1'b0;
+            out_valid            <= 1'b0;
+            out_latch            <= '0;
         end else begin
 
             req <= 1'b0;
